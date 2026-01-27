@@ -2,6 +2,13 @@ import os
 import sys
 import csv
 import pandas as pd
+from art import *
+
+
+#  ########################################################################
+#  ART
+#  ########################################################################
+tprint('DOUGH TRACKER')
 
 #  ########################################################################
 #  READ IN DATA AND PULL OUT NEEDED INFORNATION
@@ -90,9 +97,9 @@ for x in data_extracted_list:
 #  ########################################################################
 
 def dough():
-    dough_products = {'PANCAKE (FPG)' : 0.0,
-                    'PIZZA SLICE (FPG)' : 0.0,
+    dough_products = {'PIZZA SLICE (FPG)' : 0.0,
                     'PIZZA SLICE (CHICKEN MAYO)' : 0.0,
+                    'PIZZA SLICE MINI (CHICKEN MA' : 0.0,                    
                     'VETKOEK PLAIN (FPG)' : 0.0,
                     'VETKOEK CHICKEN MAYO (FPG)' : 0.0,
                     'VETKOEK MINCE (FPG)' : 0.0                        
